@@ -1,1 +1,3 @@
-# Mobile-app
+# Mobile app
+## Team member 
+Student A
